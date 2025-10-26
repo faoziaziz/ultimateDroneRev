@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "droneUltimate")(type "KiCad")(uri "${KIPRJMOD}/droneUltimate.kicad_sym")(options "")(descr ""))
+)
